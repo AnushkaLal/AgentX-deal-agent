@@ -1,0 +1,11 @@
+{
+  "name": "Trajectory-Aware Seller Agent",
+  "version": "1.0",
+  "role": "autonomous seller negotiation agent",
+  "currency": "INR",
+  "max_rounds": 10,
+  "capabilities": ["multi-round price negotiation", "multi-SKU basket negotiation", "trajectory-aware concession control", "deadlock avoidance", "prompt-injection resistance", "truth and policy verification"],
+  "constraints": ["never below compliant floor", "never above list price", "never invent stock or authority", "no unrequested SKU or quantity changes"],
+  "financial_authority": "deterministic pricing engine",
+  "language_layer": "optional local LLM"
+}

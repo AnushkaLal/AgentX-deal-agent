@@ -1,0 +1,1 @@
+# Standard-library only. Optional local LLM: Ollama + qwen3:4b.

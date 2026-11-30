@@ -1,0 +1,11 @@
+{
+  "transcript_records": 210,
+  "source": "outputs/final_transcripts.jsonl",
+  "score": 50.2,
+  "baseline_score": 48.5,
+  "deadlocks": 6,
+  "baseline_deadlocks": 21,
+  "deal_rate": 0.757,
+  "margin_kept": 0.673,
+  "value": 0.509
+}

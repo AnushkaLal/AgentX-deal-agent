@@ -1,0 +1,4 @@
+buyer,deal_rate,margin,value,deadlocks,score
+cooperative,0.89,0.78,0.69,0,69.1
+hard_bargainer,0.69,0.63,0.43,3,41.8
+manipulator,0.7,0.58,0.41,3,39.7
